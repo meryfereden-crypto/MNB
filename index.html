@@ -1,0 +1,1448 @@
+<!DOCTYPE html>
+<html lang="am" class="h-full bg-blue-50">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>የአካባቢ ሳይንስ ምዘና - Grade 3 Environmental Science Quiz</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Chilanka&family=Comfortaa:wght@400;700&family=Noto+Sans+Ethiopic:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Comfortaa', 'Noto Sans Ethiopic', sans-serif;
+        }
+        .bouncy {
+            animation: bounce 0.5s ease infinite alternate;
+        }
+        @keyframes bounce {
+            from { transform: translateY(0); }
+            to { transform: translateY(-4px); }
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between text-slate-800 selection:bg-yellow-200">
+
+    <!-- Header Section -->
+    <header class="bg-gradient-to-r from-teal-400 to-blue-500 text-white shadow-lg p-4">
+        <div class="max-w-4xl mx-auto flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="text-4xl">🌱</div>
+                <div>
+                    <h1 class="text-xl md:text-2xl font-bold tracking-wide">የአካባቢ ሳይንስ ምዘና (ምዕራፍ 4 እና 5)</h1>
+                    <p class="text-xs md:text-sm text-yellow-100 font-medium">Environmental Science Assessment for Grade 3</p>
+                </div>
+            </div>
+            <div class="bg-white/20 px-3 py-1 rounded-full text-sm font-semibold border border-white/30">
+                Grade: 3ኛ ክፍል
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="max-w-4xl w-full mx-auto px-4 py-6 flex-grow flex flex-col justify-center">
+
+        <!-- Welcome & Student Info Form (Step 1) -->
+        <div id="step-welcome" class="bg-white rounded-3xl p-6 md:p-8 shadow-xl border-4 border-teal-300 transform transition-all duration-300">
+            <div class="text-center mb-6">
+                <span class="inline-block text-6xl bouncy mb-2">🎈</span>
+                <h2 class="text-2xl md:text-3xl font-bold text-teal-600">እንኳን ደህና መጣህ/መጣሽ!</h2>
+                <p class="text-sm md:text-base text-gray-600 mt-1">የ3ኛ ክፍል አካባቢ ሳይንስ ምዕራፍ 4 እና 5 አስደሳች ፈተና።</p>
+                <div class="mt-2 text-xs text-indigo-500 font-bold bg-indigo-50 inline-block px-3 py-1 rounded-full border border-indigo-200">ጠቅላላ ውጤት: ከ60 ነጥብ (Total Score: Out of 60)</div>
+            </div>
+
+            <div class="bg-teal-50 border-2 border-teal-200 rounded-2xl p-4 mb-6">
+                <h3 class="font-bold text-teal-800 text-sm mb-2 flex items-center">
+                    <span>📝 እባክህ መጀመሪያ ስምህንና መለያ ቁጥርህን አስገባ / Enter your Details:</span>
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-bold text-gray-700 mb-1">የተማሪው ሙሉ ስም (Student's Full Name) <span class="text-red-500">*</span></label>
+                        <input type="text" id="student-name" placeholder="ለምሳሌ: አልማዝ ከበደ" class="w-full px-4 py-3 rounded-xl border-2 border-slate-300 focus:border-teal-400 focus:outline-none text-base transition duration-200">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-gray-700 mb-1">የመለያ ቁጥር / ID Number <span class="text-red-500">*</span></label>
+                        <input type="text" id="student-id" placeholder="ለምሳሌ: G3-0145" class="w-full px-4 py-3 rounded-xl border-2 border-slate-300 focus:border-teal-400 focus:outline-none text-base transition duration-200">
+                    </div>
+                </div>
+            </div>
+
+            <div class="space-y-4">
+                <div class="bg-yellow-50 border-l-4 border-yellow-400 p-3 rounded-r-xl text-xs md:text-sm text-yellow-800">
+                    <p class="font-bold">🎯 መመሪያዎች (Instructions):</p>
+                    <ul class="list-disc pl-5 mt-1 space-y-1">
+                        <li>ምዘናው 4 ክፍሎች አሉት (እውነት/ሐሰት፣ ማዛመድ፣ ክፍት ቦታ መሙላት፣ ምርጫ)።</li>
+                        <li>ስህተት ከመለስክ ትክክለኛውን መልስ እና ማብራሪያውን ወዲያውኑ ታያለህ።</li>
+                        <li>ሲጨርሱ ውጤቱን በቀጥታ ለመምህርዎ በኢሜል መላክ ይችላሉ!</li>
+                    </ul>
+                </div>
+
+                <button onclick="startQuiz()" class="w-full bg-gradient-to-r from-emerald-400 to-teal-500 hover:from-emerald-500 hover:to-teal-600 text-white font-bold text-lg py-4 px-6 rounded-2xl shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition duration-200 flex items-center justify-center space-x-2">
+                    <span>🚀 ፈተናውን ጀምር (Start Assessment)</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Quiz Container (Step 2) -->
+        <div id="step-quiz" class="hidden flex-col flex-grow">
+            <!-- Progress Tracker -->
+            <div class="bg-white rounded-2xl p-4 shadow-md border-2 border-blue-200 mb-4">
+                <div class="flex items-center justify-between text-xs font-bold text-gray-600 mb-2">
+                    <span id="quiz-section-title" class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full">ክፍል 1፡ እውነት ወይም ሐሰት</span>
+                    <span id="quiz-progress-txt">ጥያቄ 1 ከ 60</span>
+                </div>
+                <div class="w-full bg-slate-200 rounded-full h-3 overflow-hidden">
+                    <div id="quiz-progress-bar" class="bg-gradient-to-r from-blue-400 to-teal-400 h-full transition-all duration-300" style="width: 0%"></div>
+                </div>
+                <!-- Student Card Overlay Info -->
+                <div class="mt-2 pt-2 border-t border-slate-100 flex justify-between items-center text-xs text-slate-500">
+                    <span>👤 ተማሪ: <strong id="lbl-student-name" class="text-slate-700"></strong></span>
+                    <span>🆔 መለያ: <strong id="lbl-student-id" class="text-slate-700"></strong></span>
+                </div>
+            </div>
+
+            <!-- Question Card -->
+            <div class="bg-white rounded-3xl p-6 md:p-8 shadow-xl border-4 border-blue-300 flex-grow flex flex-col justify-between">
+                
+                <div id="question-area" class="space-y-6">
+                    <!-- Dynamic Question Header -->
+                    <div class="flex items-start space-x-3">
+                        <div id="q-index-badge" class="bg-teal-100 text-teal-800 font-extrabold text-lg px-3 py-1.5 rounded-2xl flex-shrink-0">1</div>
+                        <div class="flex-grow">
+                            <h3 id="q-text" class="text-lg md:text-xl font-bold text-slate-800 leading-relaxed"></h3>
+                            <p id="q-text-en" class="text-sm text-slate-500 italic mt-1"></p>
+                        </div>
+                    </div>
+
+                    <!-- Question Inputs Placeholder -->
+                    <div id="answer-options-container" class="space-y-3 pt-2">
+                        <!-- Filled dynamically based on type -->
+                    </div>
+
+                    <!-- Instant Feedback Screen -->
+                    <div id="instant-feedback" class="hidden p-4 rounded-2xl border-2 transform scale-95 transition-all duration-300">
+                        <div class="flex items-start space-x-3">
+                            <span id="feedback-icon" class="text-2xl"></span>
+                            <div>
+                                <h4 id="feedback-title" class="font-bold text-base"></h4>
+                                <div class="mt-2 text-sm space-y-2">
+                                    <p class="text-slate-700"><strong>💡 ማብራሪያ (Amharic):</strong> <span id="explanation-am"></span></p>
+                                    <p class="text-slate-500 italic"><strong>💡 Explanation (English):</strong> <span id="explanation-en"></span></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation Controls -->
+                <div class="mt-8 pt-4 border-t border-slate-100 flex flex-wrap gap-3 items-center justify-between">
+                    <button id="btn-back" onclick="navigateQuestion(-1)" class="px-5 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold transition duration-200 flex items-center space-x-1">
+                        <span>⬅️ ወደኋላ</span>
+                    </button>
+                    
+                    <div class="flex space-x-2">
+                        <button id="btn-skip" onclick="skipQuestion()" class="px-5 py-3 rounded-xl bg-yellow-100 hover:bg-yellow-200 text-yellow-800 font-bold transition duration-200">
+                            ዘለል (Skip) ⏩
+                        </button>
+                        <button id="btn-next" onclick="navigateQuestion(1)" class="px-6 py-3 rounded-xl bg-teal-500 hover:bg-teal-600 text-white font-bold transition duration-200 shadow-md">
+                            ቀጣይ ➡️
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Result Dashboard (Step 3) -->
+        <div id="step-results" class="hidden bg-white rounded-3xl p-6 md:p-8 shadow-2xl border-4 border-emerald-400">
+            <div class="text-center mb-6">
+                <span class="inline-block text-6xl bouncy mb-2">🏆</span>
+                <h2 class="text-2xl md:text-3xl font-bold text-emerald-600">ምዘናው ተጠናቋል!</h2>
+                <p class="text-gray-600 mt-1">ውጤትዎን ከዚህ በታች ይመልከቱ።</p>
+            </div>
+
+            <!-- Score Visualizer -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+                <div class="bg-emerald-50 border-2 border-emerald-200 rounded-2xl p-4 text-center">
+                    <span class="text-xs font-bold text-emerald-700 block uppercase tracking-wider">የተማሪው ስም / Name</span>
+                    <span id="res-student-name" class="text-lg font-bold text-slate-800">-</span>
+                </div>
+                <div class="bg-blue-50 border-2 border-blue-200 rounded-2xl p-4 text-center">
+                    <span class="text-xs font-bold text-blue-700 block uppercase tracking-wider">መለያ ቁጥር / ID</span>
+                    <span id="res-student-id" class="text-lg font-bold text-slate-800">-</span>
+                </div>
+                <div class="bg-amber-50 border-2 border-amber-200 rounded-2xl p-4 text-center">
+                    <span class="text-xs font-bold text-amber-700 block uppercase tracking-wider">የፈተና ውጤት / Grade</span>
+                    <span id="res-score-badge" class="text-2xl font-black text-amber-600">0 / 60</span>
+                </div>
+            </div>
+
+            <!-- Custom Score Feedback & Grade Level Indicator -->
+            <div id="score-grade-level" class="p-4 rounded-2xl border-2 mb-6 text-center">
+                <!-- Filled dynamically -->
+            </div>
+
+            <!-- Action buttons -->
+            <div class="space-y-4">
+                <div class="bg-gradient-to-r from-teal-50 to-emerald-50 border border-emerald-200 rounded-2xl p-4">
+                    <h3 class="font-bold text-emerald-950 text-sm mb-2 flex items-center">
+                        📧 ለአስተማሪ ውጤት መላኪያ (Email to Teacher)
+                    </h3>
+                    <p class="text-xs text-slate-600 mb-3">
+                        ውጤትዎን እና መልሶችዎን ለክፍል አስተማሪዎ <strong>mesayferedegn2@gmail.com</strong> በቀጥታ በኢሜል ይላኩ።
+                    </p>
+                    <button onclick="sendEmailToTeacher()" class="w-full bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-3.5 px-6 rounded-xl shadow-md transition duration-200 flex items-center justify-center space-x-2">
+                        <span>✉️ ውጤቴን በኢሜል ላክ (Email My Score)</span>
+                    </button>
+                </div>
+
+                <div class="flex gap-3">
+                    <button onclick="toggleTeacherView()" class="flex-1 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold py-3 px-4 rounded-xl text-xs md:text-sm transition duration-200">
+                        🔍 ዝርዝር መልሶችህን እይ (Review Answers)
+                    </button>
+                    <button onclick="restartQuiz()" class="flex-1 bg-indigo-50 hover:bg-indigo-100 text-indigo-700 border-2 border-indigo-200 font-bold py-3 px-4 rounded-xl text-xs md:text-sm transition duration-200">
+                        🔄 ፈተናውን እንደገና ጀምር
+                    </button>
+                </div>
+            </div>
+
+            <!-- Teachers' & Detail Response Audit Log -->
+            <div id="teacher-audit-log" class="hidden mt-8 pt-6 border-t border-slate-200 space-y-4">
+                <h3 class="font-bold text-lg text-slate-800">📋 የተማሪው ዝርዝር ምላሾች (Student Detailed Answers Log)</h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse text-xs md:text-sm">
+                        <thead>
+                            <tr class="bg-slate-100 border-b border-slate-200">
+                                <th class="p-2 font-bold text-slate-600">ተ.ቁ (No.)</th>
+                                <th class="p-2 font-bold text-slate-600">ጥያቄ (Question)</th>
+                                <th class="p-2 font-bold text-slate-600">የተማሪው መልስ (Your Answer)</th>
+                                <th class="p-2 font-bold text-slate-600">ትክክለኛ መልስ (Correct)</th>
+                                <th class="p-2 font-bold text-slate-600">ሁኔታ (Status)</th>
+                            </tr>
+                        </thead>
+                        <tbody id="audit-table-body">
+                            <!-- Populated dynamically -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Interactive Help Tooltip & Footer -->
+    <footer class="bg-slate-800 text-slate-400 py-6 text-center text-xs mt-12 border-t-4 border-teal-400">
+        <div class="max-w-4xl mx-auto px-4 space-y-2">
+            <p class="font-bold text-teal-400 text-sm">የ3ኛ ክፍል አካባቢ ሳይንስ ምዘና መተግበሪያ (Grade 3 Environmental Science Quiz App)</p>
+            <p>Designed with ❤️ for primary school learners to foster interactive digital education.</p>
+            <p>&copy; 2026. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Quiz Engine and Database Script -->
+    <script>
+        // Quiz questions structured schema based exactly on prompt contents.
+        // Covers 10 True/False, 10 Matching, 10 Fill Blank, 30 Choice questions = 60 items total.
+        const quizDatabase = [
+            // --- PART 1: TRUE/FALSE (10 Questions, indexed 0 - 9) ---
+            {
+                part: 1,
+                partTitle: "ክፍል 1፡ እውነት ወይም ሐሰት (True or False)",
+                type: "true_false",
+                text: "ባህል ማለት የአንድ ማኅበረሰብ የአኗኗር ዘይቤ ነው።",
+                textEn: "Culture means the lifestyle/way of living of a society.",
+                options: ["እውነት (True)", "ሐሰት (False)"],
+                correct: "እውነት (True)",
+                explanationAm: "ባህል ማለት የአንድ ማኅበረሰብ አጠቃላይ የአኗኗር ዘይቤ (አለባበስ፣ አመጋገብ፣ እምነትና ቋንቋ) መግለጫ ነው።",
+                explanationEn: "Culture describes the overall way of life, including food, clothing, language, and customs of a community."
+            },
+            {
+                part: 1,
+                partTitle: "ክፍል 1፡ እውነት ወይም ሐሰት (True or False)",
+                type: "true_false",
+                text: "የሁሉም ማኅበረሰብ ባህልና የአለባበስ ዘዴ ተመሳሳይ ነው።",
+                textEn: "The culture and dressing style of all societies are the same.",
+                options: ["እውነት (True)", "ሐሰት (False)"],
+                correct: "ሐሰት (False)",
+                explanationAm: "የተለያዩ ማኅበረሰቦች የአየር ንብረት እና የአካባቢያዊ ሁኔታዎችን መሠረት ያደረገ የተለያየ ባህልና አለባበስ አላቸው።",
+                explanationEn: "Different societies have diverse clothing styles and cultures shaped by environment and heritage."
+            },
+            {
+                part: 1,
+                partTitle: "ክፍል 1፡ እውነት ወይም ሐሰት (True or False)",
+                type: "true_false",
+                text: "ባህል ከትውልድ ወደ ትውልድ የሚሸጋገርና የሚያድግ ነገር ነው፡፡",
+                textEn: "Culture is passed down from generation to generation and continues to grow.",
+                options: ["እውነት (True)", "ሐሰት (False)"],
+                correct: "እውነት (True)",
+                explanationAm: "ባህል በንግግር፣ በድርጊትና በልምድ ከትውልድ ወደ ትውልድ እየተላለፈ ያድጋል።",
+                explanationEn: "Culture is inherited and grows as it is transmitted across generations through communication and custom."
+            },
+            {
+                part: 1,
+                partTitle: "ክፍል 1፡ እውነት ወይም ሐሰት (True or False)",
+                type: "true_false",
+                text: "እርከን መሥራትና ዛፍ መትከል የተፈጥሮ ሀብትን ለመንከባከብ አይጠቅምም።",
+                textEn: "Terracing and planting trees do not help in conserving natural resources.",
+                options: ["እውነት (True)", "ሐሰት (False)"],
+                correct: "ሐሰት (False)",
+                explanationAm: "እርከን መሥራትና ዛፍ መትከል የአፈር መሸርሸርን በመከላከልና ውሃን በመጠበቅ ተፈጥሮን ለመንከባከብ ትልቅ ጥቅም ይሰጣሉ።",
+                explanationEn: "Terracing and tree planting are powerful techniques used to protect soil from erosion and conserve water."
+            },
+            {
+                part: 1,
+                partTitle: "ክፍል 1፡ እውነት ወይም ሐሰት (True or False)",
+                type: "true_false",
+                text: "ሞቃታማ አየር ንብረት ባላቸው አካባቢዎች ሰዎች ወፍራም ልብስ ይለብሳሉ።",
+                textEn: "People wear thick clothes in hot climate regions.",
+                options: ["እውነት (True)", "ሐሰት (False)"],
+                correct: "ሐሰት (False)",
+                explanationAm: "በሞቃታማ አካባቢዎች ሰዎች ሰውነታቸውን ለማቀዝቀዝ ሲሉ ስስና አየር የሚያስገቡ ልብሶችን ያዘወትራሉ።",
+                explanationEn: "In hot climates, lightweight and thin clothing is preferred to stay cool."
+            },
+            {
+                part: 1,
+                partTitle: "ክፍል 1፡ እውነት ወይም ሐሰት (True or False)",
+                type: "true_false",
+                text: "ገንዘብ በንግድ እንቅስቃሴ ውስጥ ዕቃዎችን ለመግዛት ከፍተኛ ሚና አለው።",
+                textEn: "Money plays a high role in purchasing goods in trade activities.",
+                options: ["እውነት (True)", "ሐሰት (False)"],
+                correct: "እውነት (True)",
+                explanationAm: "ገንዘብ በንግድ እንቅስቃሴ ውስጥ እንደ ሁለንተናዊ የልውውጥ መለኪያ ወይም መገበያያ ሆኖ ያገለግላል።",
+                explanationEn: "Money is the primary medium of exchange used for buying goods and services."
+            },
+            {
+                part: 1,
+                partTitle: "ክፍል 1፡ እውነት ወይም ሐሰት (True or False)",
+                type: "true_false",
+                text: "የመኪና መንገድን በምናቋርጥበት ጊዜ ወደ ግራና ቀኝ ማየት አያስፈልግም።",
+                textEn: "It is not necessary to look left and right when crossing a road.",
+                options: ["እውነት (True)", "ሐሰት (False)"],
+                correct: "ሐሰት (False)",
+                explanationAm: "የትራፊክ አደጋን ለመከላከል ሁልጊዜ መንገድ ስናቋርጥ ቆመን ወደ ግራና ቀኝ መመልከት አለብን።",
+                explanationEn: "Always stop and look both left and right to verify no vehicle is approaching before crossing."
+            },
+            {
+                part: 1,
+                partTitle: "ክፍል 1፡ እውነት ወይም ሐሰት (True or False)",
+                type: "true_false",
+                text: "በእግረኛ ማቋረጫ መስመር (ዜብራ) ላይ ኳስ መጫወት ፈፅሞ የተከለከለ ነው።",
+                textEn: "Playing football on pedestrian zebra crossings is strictly forbidden.",
+                options: ["እውነት (True)", "ሐሰት (False)"],
+                correct: "እውነት (True)",
+                explanationAm: "የእግረኛ ማቋረጫ መንገድን ለመሻገር ብቻ ስለሚውል በዚያ ላይ መጫወት ለከፍተኛ አደጋ ያጋልጣል።",
+                explanationEn: "Zebra crossings are dedicated zones for crossing roads, making play extremely dangerous and forbidden."
+            },
+            {
+                part: 1,
+                partTitle: "ክፍል 1፡ እውነት ወይም ሐሰት (True or False)",
+                type: "true_false",
+                text: "የኤች.አይ.ቪ ቫይረስ በደም ውስጥ መኖሩን ማረጋገጥ የሚቻለው በምርመራ ብቻ ነው።",
+                textEn: "The presence of HIV in the blood can only be confirmed through a laboratory test.",
+                options: ["እውነት (True)", "ሐሰት (False)"],
+                correct: "እውነት (True)",
+                explanationAm: "አንድ ሰው በደሙ ውስጥ የኤች.አይ.ቪ ቫይረስ መኖር አለመኖሩን በውጭ መልክ ብቻ ማወቅ አይቻልም፤ ማወቅ የሚቻለው በደም ምርመራ ብቻ ነው።",
+                explanationEn: "Laboratory blood screenings are the only definitive scientific method to determine HIV status."
+            },
+            {
+                part: 1,
+                partTitle: "ክፍል 1፡ እውነት ወይም ሐሰት (True or False)",
+                type: "true_false",
+                text: "የኤች.አይ.ቪ/ኤድስ መድኃኒቶች ቫይረሱ በሰውነት ውስጥ በፍጥነት እንዳይረባ ያደርጋሉ።",
+                textEn: "HIV/AIDS medications (ARVs) prevent the virus from replicating rapidly in the body.",
+                options: ["እውነት (True)", "ሐሰት (False)"],
+                correct: "እውነት (True)",
+                explanationAm: "ምንም እንኳን ሙሉ በሙሉ የሚፈውስ ባይሆንም የፀረ-ኤች.አይ.ቪ መድኃኒቶች ቫይረሱ እንዳይባዛና በሽታ የመከላከል አቅምን እንዲጠብቅ ይረዳሉ።",
+                explanationEn: "Anti-retroviral therapies (ARVs) slow down the reproduction of the virus to protect the immune system."
+            },
+
+            // --- PART 2: MATCHING (10 Questions, indexed 10 - 19) ---
+            // These will be rendered with interactive selection to make it kid-friendly
+            {
+                part: 2,
+                partTitle: "ክፍል 2፡ ማዛመድ (Matching Assessment)",
+                type: "matching",
+                text: "ባህል ብዝኀነት (Cultural Diversity)",
+                textEn: "Match 'Cultural Diversity' with its correct meaning.",
+                options: [
+                    "የንግድ ሥራ የሚከናወንበት ቦታ (Place of trade)",
+                    "እጅን በመጠቀም ዕቃዎችን ማምረት (Handmade production)",
+                    "አደጋን ለመከላከል የትራፊክ ደንብ ማክበር (Road safety)",
+                    "የኤድስ በሽታ መነሻ የሆነ ቫይረስ (Virus causing AIDS)",
+                    "ሰዎችና ዕቃዎች የሚንቀሳቀሱበት ዘዴ (Mode of transport)",
+                    "ልዩነትን ማክበርና አብሮ መኖር (Respecting differences & coexisting)",
+                    "ዕቃዎችን የመግዛትና የመሸጥ ሂደት (Process of buying & selling)",
+                    "ተሽከርካሪዎች እንዲቆሙ እግረኛ እንዲሄድ የሚያዝ (Stops cars, lets pedestrians cross)",
+                    "ተሽከርካሪዎች እንዲሄዱ የሚያዝ መብራት (Instructs vehicles to move)",
+                    "የእግረኛ ማቋረጫ ነጭና ጥቁር መስመር (Pedestrian crossing markings)"
+                ],
+                correct: "ልዩነትን ማክበርና አብሮ መኖር (Respecting differences & coexisting)",
+                explanationAm: "የባህል ብዝኀነት ማለት በባህል መለያየት ሳይገድበን እርስ በርስ በመከባበርና በመቻቻል አብሮ መኖር ነው።",
+                explanationEn: "Cultural diversity entails respecting structural difference in ways of life and living cohesively."
+            },
+            {
+                part: 2,
+                partTitle: "ክፍል 2፡ ማዛመድ (Matching Assessment)",
+                type: "matching",
+                text: "ንግድ (Trade)",
+                textEn: "Match 'Trade' with its correct definition.",
+                options: [
+                    "የንግድ ሥራ የሚከናወንበት ቦታ (Place of trade)",
+                    "እጅን በመጠቀም ዕቃዎችን ማምረት (Handmade production)",
+                    "አደጋን ለመከላከል የትራፊክ ደንብ ማክበር (Road safety)",
+                    "የኤድስ በሽታ መነሻ የሆነ ቫይረስ (Virus causing AIDS)",
+                    "ሰዎችና ዕቃዎች የሚንቀሳቀሱበት ዘዴ (Mode of transport)",
+                    "ልዩነትን ማክበርና አብሮ መኖር (Respecting differences & coexisting)",
+                    "ዕቃዎችን የመግዛትና የመሸጥ ሂደት (Process of buying & selling)",
+                    "ተሽከርካሪዎች እንዲቆሙ እግረኛ እንዲሄድ የሚያዝ (Stops cars, lets pedestrians cross)",
+                    "ተሽከርካሪዎች እንዲሄዱ የሚያዝ መብራት (Instructs vehicles to move)",
+                    "የእግረኛ ማቋረጫ ነጭና ጥቁር መስመር (Pedestrian crossing markings)"
+                ],
+                correct: "ዕቃዎችን የመግዛትና የመሸጥ ሂደት (Process of buying & selling)",
+                explanationAm: "ንግድ ማለት በሰዎች መካከል የሚከናወን የዕቃዎችና የአገልግሎቶች ሽያጭና ግዢ ሂደት ነው።",
+                explanationEn: "Trade is defined as the economic activity of exchanging, buying, and selling merchandise."
+            },
+            {
+                part: 2,
+                partTitle: "ክፍል 2፡ ማዛመድ (Matching Assessment)",
+                type: "matching",
+                text: "እደ-ጥበብ (Handicraft)",
+                textEn: "Match 'Handicraft' with its correct definition.",
+                options: [
+                    "የንግድ ሥራ የሚከናወንበት ቦታ (Place of trade)",
+                    "እጅን በመጠቀም ዕቃዎችን ማምረት (Handmade production)",
+                    "አደጋን ለመከላከል የትራፊክ ደንብ ማክበር (Road safety)",
+                    "የኤድስ በሽታ መነሻ የሆነ ቫይረስ (Virus causing AIDS)",
+                    "ሰዎችና ዕቃዎች የሚንቀሳቀሱበት ዘዴ (Mode of transport)",
+                    "ልዩነትን ማክበርና አብሮ መኖር (Respecting differences & coexisting)",
+                    "ዕቃዎችን የመግዛትና የመሸጥ ሂደት (Process of buying & selling)",
+                    "ተሽከርካሪዎች እንዲቆሙ እግረኛ እንዲሄድ የሚያዝ (Stops cars, lets pedestrians cross)",
+                    "ተሽከርካሪዎች እንዲሄዱ የሚያዝ መብራት (Instructs vehicles to move)",
+                    "የእግረኛ ማቋረጫ ነጭና ጥቁር መስመር (Pedestrian crossing markings)"
+                ],
+                correct: "እጅን በመጠቀም ዕቃዎችን ማምረት (Handmade production)",
+                explanationAm: "እደ-ጥበብ ማለት ሰዎች የፈጠራ ተሰጥኦአቸውንና እጃቸውን በመጠቀም የዕለት ተዕለት መገልገያዎችን የሚያመርቱበት ጥበብ ነው።",
+                explanationEn: "Handicraft is the skilled work of creating beautiful or useful things using primarily hand labor."
+            },
+            {
+                part: 2,
+                partTitle: "ክፍል 2፡ ማዛመድ (Matching Assessment)",
+                type: "matching",
+                text: "ገበያ (Market)", // Represented as צחר/ገበያ in Ethiopia Curriculum
+                textEn: "Match 'Market' with its correct definition.",
+                options: [
+                    "የንግድ ሥራ የሚከናወንበት ቦታ (Place of trade)",
+                    "እጅን በመጠቀም ዕቃዎችን ማምረት (Handmade production)",
+                    "አደጋን ለመከላከል የትራፊክ ደንብ ማክበር (Road safety)",
+                    "የኤድስ በሽታ መነሻ የሆነ ቫይረስ (Virus causing AIDS)",
+                    "ሰዎችና ዕቃዎች የሚንቀሳቀሱበት ዘዴ (Mode of transport)",
+                    "ልዩነትን ማክበርና አብሮ መኖር (Respecting differences & coexisting)",
+                    "ዕቃዎችን የመግዛትና የመሸጥ ሂደት (Process of buying & selling)",
+                    "ተሽከርካሪዎች እንዲቆሙ እግረኛ እንዲሄድ የሚያዝ (Stops cars, lets pedestrians cross)",
+                    "ተሽከርካሪዎች እንዲሄዱ የሚያዝ መብራት (Instructs vehicles to move)",
+                    "የእግረኛ ማቋረጫ ነጭና ጥቁር መስመር (Pedestrian crossing markings)"
+                ],
+                correct: "የንግድ ሥራ የሚከናወንበት ቦታ (Place of trade)",
+                explanationAm: "ገበያ ማለት ሻጮችና ገዢዎች ተገናኝተው የንግድ ስራን የሚያከናውኑበት አካላዊ ወይም ምናባዊ ቦታ ነው።",
+                explanationEn: "Market is the designated venue or platform where commercial trading of items takes place."
+            },
+            {
+                part: 2,
+                partTitle: "ክፍል 2፡ ማዛመድ (Matching Assessment)",
+                type: "matching",
+                text: "የመንገድ ደኅንነት (Road Safety)",
+                textEn: "Match 'Road Safety' with its correct definition.",
+                options: [
+                    "የንግድ ሥራ የሚከናወንበት ቦታ (Place of trade)",
+                    "እጅን በመጠቀም ዕቃዎችን ማምረት (Handmade production)",
+                    "አደጋን ለመከላከል የትራፊክ ደንብ ማክበር (Road safety)",
+                    "የኤድስ በሽታ መነሻ የሆነ ቫይረስ (Virus causing AIDS)",
+                    "ሰዎችና ዕቃዎች የሚንቀሳቀሱበት ዘዴ (Mode of transport)",
+                    "ልዩነትን ማክበርና አብሮ መኖር (Respecting differences & coexisting)",
+                    "ዕቃዎችን የመግዛትና የመሸጥ ሂደት (Process of buying & selling)",
+                    "ተሽከርካሪዎች እንዲቆሙ እግረኛ እንዲሄድ የሚያዝ (Stops cars, lets pedestrians cross)",
+                    "ተሽከርካሪዎች እንዲሄዱ የሚያዝ መብራት (Instructs vehicles to move)",
+                    "የእግረኛ ማቋረጫ ነጭና ጥቁር መስመር (Pedestrian crossing markings)"
+                ],
+                correct: "አደጋን ለመከላከል የትራፊክ ደንብ ማክበር (Road safety)",
+                explanationAm: "የመንገድ ደኅንነት ማለት በመንገድ ላይ የሚደርሱ አደጋዎችን ለመከላከል የትራፊክ ደንቦችን በአግባቡ መተግበር ነው።",
+                explanationEn: "Road safety involves adhering closely to transit rules to minimize accidents."
+            },
+            {
+                part: 2,
+                partTitle: "ክፍል 2፡ ማዛመድ (Matching Assessment)",
+                type: "matching",
+                text: "አረንጓዴ መብራት (Green Traffic Light)",
+                textEn: "Match 'Green Traffic Light' with its correct meaning.",
+                options: [
+                    "የንግድ ሥራ የሚከናወንበት ቦታ (Place of trade)",
+                    "እጅን በመጠቀም ዕቃዎችን ማምረት (Handmade production)",
+                    "አደጋን ለመከላከል የትራፊክ ደንብ ማክበር (Road safety)",
+                    "የኤድስ በሽታ መነሻ የሆነ ቫይረስ (Virus causing AIDS)",
+                    "ሰዎችና ዕቃዎች የሚንቀሳቀሱበት ዘዴ (Mode of transport)",
+                    "ልዩነትን ማክበርና አብሮ መኖር (Respecting differences & coexisting)",
+                    "ዕቃዎችን የመግዛትና የመሸጥ ሂደት (Process of buying & selling)",
+                    "ተሽከርካሪዎች እንዲቆሙ እግረኛ እንዲሄድ የሚያዝ (Stops cars, lets pedestrians cross)",
+                    "ተሽከርካሪዎች እንዲሄዱ የሚያዝ መብራት (Instructs vehicles to move)",
+                    "የእግረኛ ማቋረጫ ነጭና ጥቁር መስመር (Pedestrian crossing markings)"
+                ],
+                correct: "ተሽከርካሪዎች እንዲሄዱ የሚያዝ መብራት (Instructs vehicles to move)",
+                explanationAm: "የአረንጓዴ መብራት ምልክት ለተሽከርካሪዎች ማለፍ እንደሚችሉ ፍቃድ ይሰጣል።",
+                explanationEn: "Green traffic lights instruct drivers that they are free to proceed."
+            },
+            {
+                part: 2,
+                partTitle: "ክፍል 2፡ ማዛመድ (Matching Assessment)",
+                type: "matching",
+                text: "ቀይ መብራት (Red Traffic Light)",
+                textEn: "Match 'Red Traffic Light' with its correct meaning.",
+                options: [
+                    "የንግድ ሥራ የሚከናወንበት ቦታ (Place of trade)",
+                    "እጅን በመጠቀም ዕቃዎችን ማምረት (Handmade production)",
+                    "አደጋን ለመከላከል የትራፊክ ደንብ ማክበር (Road safety)",
+                    "የኤድስ በሽታ መነሻ የሆነ ቫይረስ (Virus causing AIDS)",
+                    "ሰዎችና ዕቃዎች የሚንቀሳቀሱበት ዘዴ (Mode of transport)",
+                    "ልዩነትን ማክበርና አብሮ መኖር (Respecting differences & coexisting)",
+                    "ዕቃዎችን የመግዛትና የመሸጥ ሂደት (Process of buying & selling)",
+                    "ተሽከርካሪዎች እንዲቆሙ እግረኛ እንዲሄድ የሚያዝ (Stops cars, lets pedestrians cross)",
+                    "ተሽከርካሪዎች እንዲሄዱ የሚያዝ መብራት (Instructs vehicles to move)",
+                    "የእግረኛ ማቋረጫ ነጭና ጥቁር መስመር (Pedestrian crossing markings)"
+                ],
+                correct: "ተሽከርካሪዎች እንዲቆሙ እግረኛ እንዲሄድ የሚያዝ (Stops cars, lets pedestrians cross)",
+                explanationAm: "ቀይ መብራት ተሽከርካሪዎች እንዲቆሙ በማዘዝ እግረኞች በሰላም እንዲሻገሩ ያደርጋል።",
+                explanationEn: "The red signal brings vehicles to a halt, allowing pedestrians to traverse the crossing zones."
+            },
+            {
+                part: 2,
+                partTitle: "ክፍል 2፡ ማዛመድ (Matching Assessment)",
+                type: "matching",
+                text: "መጓጓዣ (Transportation)",
+                textEn: "Match 'Transportation' with its correct meaning.",
+                options: [
+                    "የንግድ ሥራ የሚከናወንበት ቦታ (Place of trade)",
+                    "እጅን በመጠቀም ዕቃዎችን ማምረት (Handmade production)",
+                    "አደጋን ለመከላከል የትራፊክ ደንብ ማክበር (Road safety)",
+                    "የኤድስ በሽታ መነሻ የሆነ ቫይረስ (Virus causing AIDS)",
+                    "ሰዎችና ዕቃዎች የሚንቀሳቀሱበት ዘዴ (Mode of transport)",
+                    "ልዩነትን ማክበርና አብሮ መኖር (Respecting differences & coexisting)",
+                    "ዕቃዎችን የመግዛትና የመሸጥ ሂደት (Process of buying & selling)",
+                    "ተሽከርካሪዎች እንዲቆሙ እግረኛ እንዲሄድ የሚያዝ (Stops cars, lets pedestrians cross)",
+                    "ተሽከርካሪዎች እንዲሄዱ የሚያዝ መብራት (Instructs vehicles to move)",
+                    "የእግረኛ ማቋረጫ ነጭና ጥቁር መስመር (Pedestrian crossing markings)"
+                ],
+                correct: "ሰዎችና ዕቃዎች የሚንቀሳቀሱበት ዘዴ (Mode of transport)",
+                explanationAm: "መጓጓዣ ማለት ሰዎችና ዕቃዎች ከአንድ የጂኦግራፊ ቦታ ወደ ሌላ ቦታ የሚዘዋወሩበት ዘዴ ነው።",
+                explanationEn: "Transportation facilitates the physical relocation of people and goods from point A to B."
+            },
+            {
+                part: 2,
+                partTitle: "ክፍል 2፡ ማዛመድ (Matching Assessment)",
+                type: "matching",
+                text: "ኤች.አይ.ቪ (HIV)",
+                textEn: "Match 'HIV' with its correct description.",
+                options: [
+                    "የንግድ ሥራ የሚከናወንበት ቦታ (Place of trade)",
+                    "እጅን በመጠቀም ዕቃዎችን ማምረት (Handmade production)",
+                    "አደጋን ለመከላከል የትራፊክ ደንብ ማክበር (Road safety)",
+                    "የኤድስ በሽታ መነሻ የሆነ ቫይረስ (Virus causing AIDS)",
+                    "ሰዎችና ዕቃዎች የሚንቀሳቀሱበት ዘዴ (Mode of transport)",
+                    "ልዩነትን ማክበርና አብሮ መኖር (Respecting differences & coexisting)",
+                    "ዕቃዎችን የመግዛትና የመሸጥ ሂደት (Process of buying & selling)",
+                    "ተሽከርካሪዎች እንዲቆሙ እግረኛ እንዲሄድ የሚያዝ (Stops cars, lets pedestrians cross)",
+                    "ተሽከርካሪዎች እንዲሄዱ የሚያዝ መብራት (Instructs vehicles to move)",
+                    "የእግረኛ ማቋረጫ ነጭና ጥቁር መስመር (Pedestrian crossing markings)"
+                ],
+                correct: "የኤድስ በሽታ መነሻ የሆነ ቫይረስ (Virus causing AIDS)",
+                explanationAm: "ኤች.አይ.ቪ የሰውነት በሽታ መከላከል አቅምን በማዳከም ለኤድስ በሽታ መከሰት ምክንያት የሚሆን ቫይረስ ነው።",
+                explanationEn: "HIV stands for Human Immunodeficiency Virus, the retrovirus which triggers AIDS."
+            },
+            {
+                part: 2,
+                partTitle: "ክፍል 2፡ ማዛመድ (Matching Assessment)",
+                type: "matching",
+                text: "ዜብራ (Zebra Crossing)",
+                textEn: "Match 'Zebra' with its correct definition.",
+                options: [
+                    "የንግድ ሥራ የሚከናወንበት ቦታ (Place of trade)",
+                    "እጅን በመጠቀም ዕቃዎችን ማምረት (Handmade production)",
+                    "አደጋን ለመከላከል የትራፊክ ደንብ ማክበር (Road safety)",
+                    "የኤድስ በሽታ መነሻ የሆነ ቫይረስ (Virus causing AIDS)",
+                    "ሰዎችና ዕቃዎች የሚንቀሳቀሱበት ዘዴ (Mode of transport)",
+                    "ልዩነትን ማክበርና አብሮ መኖር (Respecting differences & coexisting)",
+                    "ዕቃዎችን የመግዛትና የመሸጥ ሂደት (Process of buying & selling)",
+                    "ተሽከርካሪዎች እንዲቆሙ እግረኛ እንዲሄድ የሚያዝ (Stops cars, lets pedestrians cross)",
+                    "ተሽከርካሪዎች እንዲሄዱ የሚያዝ መብራት (Instructs vehicles to move)",
+                    "የእግረኛ ማቋረጫ ነጭና ጥቁር መስመር (Pedestrian crossing markings)"
+                ],
+                correct: "የእግረኛ ማቋረጫ ነጭና ጥቁር መስመር (Pedestrian crossing markings)",
+                explanationAm: "በአስፋልት ላይ የሚሳሉ ነጭና ጥቁር መስመሮች እግረኞች በሰላምና በአስተማማኝ ሁኔታ መንገድ እንዲሻገሩ ይረዳሉ።",
+                explanationEn: "A zebra crossing consists of black and white stripes on roads indicating priority path for pedestrians."
+            },
+
+            // --- PART 3: FILL IN THE BLANK (10 items - converted into targeted interactive multi-choice matching elements based on Word Bank) ---
+            {
+                part: 3,
+                partTitle: "ክፍል 3፡ ክፍት ቦታዎችን ሙሉ (Fill in the Blank)",
+                type: "fill_blank",
+                text: "የአንድ ማኅበረሰብ መለያና መታወቂያ የሆነው የአኗኗር ዘይቤ ________ ይባላል።",
+                textEn: "The lifestyle of a community which is its identifier is called ________.",
+                options: ["ገዢና ሻጭ", "ግመል", "ንግድ", "ባህል", "አየር ንብረት", "ሦስት", "ሁለት", "ምርመራ", "ድንበር ተሻጋሪ", "ኢንዱስትሪ"],
+                correct: "ባህል",
+                explanationAm: "ባህል የማኅበረሰቡን መለያ ባህሪ፣ መታወቂያና የአኗኗር ዘይቤ የሚወክል ዋና ቃል ነው።",
+                explanationEn: "Culture serves as the essential signature lifestyle and identity markers of a society."
+            },
+            {
+                part: 3,
+                partTitle: "ክፍል 3፡ ክፍት ቦታዎችን ሙሉ (Fill in the Blank)",
+                type: "fill_blank",
+                text: "ከጥንታውያን ወይም ባህላዊ የመጓጓዣ ዘዴዎች መካከል አንዱ የቤት እንስሳ የሆነው ________ ነው።",
+                textEn: "One of the ancient or traditional transportation modes is the domestic animal called ________.",
+                options: ["ገዢና ሻጭ", "ግመል", "ንግድ", "ባህል", "አየር ንብረት", "ሦስት", "ሁለት", "ምርመራ", "ድንበር ተሻጋሪ", "ኢንዱስትሪ"],
+                correct: "ግመል",
+                explanationAm: "በበረሃማና አስቸጋሪ መንገዶች ላይ ግመል እጅግ ጥንታዊና አስተማማኝ የመጓጓዣና የመጫኛ እንስሳ ነው።",
+                explanationEn: "Camels are iconic traditional animals used for transporting goods and people across arid zones."
+            },
+            {
+                part: 3,
+                partTitle: "ክፍል 3፡ ክፍት ቦታዎችን ሙሉ (Fill in the Blank)",
+                type: "fill_blank",
+                text: "በጉለሌ ክፍለ ከተማ ብርድ ስለሚሆን ወፍራም ልብስ መለበሱ በ ________ ምክንያት ነው።",
+                textEn: "Wearing thick clothes because it is cold in Gullele Sub-city is due to ________.",
+                options: ["ገዢና ሻጭ", "ግመል", "ንግድ", "ባህል", "አየር ንብረት", "ሦስት", "ሁለት", "ምርመራ", "ድንበር ተሻጋሪ", "ኢንዱስትሪ"],
+                correct: "አየር ንብረት",
+                explanationAm: "የአንድ አካባቢ ቀዝቃዛ ወይም ሞቃት መሆን ከአየር ንብረት ሁኔታ ጋር የተቆራኘ በመሆኑ የሰዎችን አለባበስ ይወስናል።",
+                explanationEn: "Local climate dictates clothes selection; cold areas like Gullele require heavy thermal wear."
+            },
+            {
+                part: 3,
+                partTitle: "ክፍል 3፡ ክፍት ቦታዎችን ሙሉ (Fill in the Blank)",
+                type: "fill_blank",
+                text: "የተሸከርካሪ ማስተላለፊያ የትራፊክ መብራት ቀለማት ብዛት ________ ናቸው።",
+                textEn: "The number of colors on a vehicle traffic light is ________.",
+                options: ["ገዢና ሻጭ", "ግመል", "ንግድ", "ባህል", "አየር ንብረት", "ሦስት", "ሁለት", "ምርመራ", "ድንበር ተሻጋሪ", "ኢንዱስትሪ"],
+                correct: "ሦስት",
+                explanationAm: "የትራፊክ መብራቶች ሦስት ቀለማት (ቀይ፣ ቢጫ፣ አረንጓዴ) አሏቸው።",
+                explanationEn: "Vehicle traffic signal control contains exactly three colors (Red, Yellow, and Green)."
+            },
+            {
+                part: 3,
+                partTitle: "ክፍል 3፡ ክፍት ቦታዎችን ሙሉ (Fill in the Blank)",
+                type: "fill_blank",
+                text: "ገቢ የሚያስገኝ ሕጋዊ የሥራ መስክ ወይም እንቅስቃሴ ________ ይባላል።",
+                textEn: "An income-generating legal business sector or activity is called ________.",
+                options: ["ገዢና ሻጭ", "ግመል", "ንግድ", "ባህል", "አየር ንብረት", "ሦስት", "ሁለት", "ምርመራ", "ድንበር ተሻጋሪ", "ኢንዱስትሪ"],
+                correct: "ንግድ",
+                explanationAm: "ንግድ ሰዎች ገቢ ለማግኘትና ፍላጎታቸውን ለማሟላት የሚያከናውኑት ሕጋዊ የኢኮኖሚ እንቅስቃሴ ነው።",
+                explanationEn: "Trade is a formalized, legal economic activity designed to generate livelihood incomes."
+            },
+            {
+                part: 3,
+                partTitle: "ክፍል 3፡ ክፍት ቦታዎችን ሙሉ (Fill in the Blank)",
+                type: "fill_blank",
+                text: "የእግረኛ ማስተላለፊያ መብራቶች (ቀይ እና አረንጓዴ) በቁጥር ________ ዓይነቶች ናቸው።",
+                textEn: "Pedestrian control signals (red and green) are ________ in number.",
+                options: ["ገዢና ሻጭ", "ግመል", "ንግድ", "ባህል", "አየር ንብረት", "ሦስት", "ሁለት", "ምርመራ", "ድንበር ተሻጋሪ", "ኢንዱስትሪ"],
+                correct: "ሁለት",
+                explanationAm: "የእግረኛ መብራቶች ሁለት ብቻ ሲሆኑ እነሱም ቀይ (ቁም) እና አረንጓዴ (ተሻገር) ናቸው።",
+                explanationEn: "Pedestrian signals utilize exactly two lighting patterns: Red (stop) and Green (cross)."
+            },
+            {
+                part: 3,
+                partTitle: "ክፍል 3፡ ክፍት ቦታዎችን ሙሉ (Fill in the Blank)",
+                type: "fill_blank",
+                text: "ጥሬ ዕቃዎችን በዘመናዊ መሣሪያዎች ወደ ጠቃሚ ዕቃ የሚቀይር የሥራ ዘርፍ ________ ነው።",
+                textEn: "The sector that converts raw materials into useful products using modern machines is ________.",
+                options: ["ገዢና ሻጭ", "ግመል", "ንግድ", "ባህል", "አየር ንብረት", "ሦስት", "ሁለት", "ምርመራ", "ድንበር ተሻጋሪ", "ኢንዱስትሪ"],
+                correct: "ኢንዱስትሪ",
+                explanationAm: "ኢንዱስትሪ ጥሬ ዕቃዎችን በፋብሪካዎችና በማሽኖች አማካኝነት ወደ ተጠናቀቁ ምርቶች የሚቀይር ሰፊ ዘርፍ ነው።",
+                explanationEn: "Industry refers to economic setups converting basic raw substances into processed products."
+            },
+            {
+                part: 3,
+                partTitle: "ክፍል 3፡ ክፍት ቦታዎችን ሙሉ (Fill in the Blank)",
+                type: "fill_blank",
+                text: "ኤች.አይ.ቪ/ኤድስ እና የመንገድ ደኅንነት በአሁኑ ጊዜ ________ ችግሮች ተብለው ይጠራሉ።",
+                textEn: "HIV/AIDS and Road Safety issues are currently considered as ________ issues.",
+                options: ["ገዢና ሻጭ", "ግመል", "ንግድ", "ባህል", "አየር ንብረት", "ሦስት", "ሁለት", "ምርመራ", "ድንበር ተሻጋሪ", "ኢንዱስትሪ"],
+                correct: "ድንበር ተሻጋሪ",
+                explanationAm: "እነዚህ ችግሮች በአንድ ሀገር ወይም ቀጠና ብቻ ሳይወሰኑ ዓለምን በሙሉ የሚፈትኑ በመሆናቸው ድንበር ተሻጋሪ ይባላሉ።",
+                explanationEn: "These cross-cutting development and health issues are categorized as transboundary (cross-border) challenges."
+            },
+            {
+                part: 3,
+                partTitle: "ክፍል 3፡ ክፍት ቦታዎችን ሙሉ (Fill in the Blank)",
+                type: "fill_blank",
+                text: "በገበያ ቦታ ላይ በዋናነት የሚሳተፉት ሁለት ሰዎች ________ ይባላሉ።",
+                textEn: "The two main active participants in a marketplace are called ________.",
+                options: ["ገዢና ሻጭ", "ግመል", "ንግድ", "ባህል", "አየር ንብረት", "ሦስት", "ሁለት", "ምርመራ", "ድንበር ተሻጋሪ", "ኢንዱስትሪ"],
+                correct: "ገዢና ሻጭ",
+                explanationAm: "በገበያ ግብይት ላይ ሻጭ (ዕቃ የሚያቀርብ) እና ገዢ (ገንዘብ ከፍሎ የሚወስድ) ዋና ተዋናዮች ናቸው።",
+                explanationEn: "Buyers and sellers represent the dual foundational pillars of any market transaction."
+            },
+            {
+                part: 3,
+                partTitle: "ክፍል 3፡ ክፍት ቦታዎችን ሙሉ (Fill in the Blank)",
+                type: "fill_blank",
+                text: "አንድ ሰው በደሙ ውስጥ ቫይረሱ መኖሩን በእርግጠኝነት ማወቅ የሚችለው በ ________ ብቻ ነው።",
+                textEn: "A person can check and verify their HIV status with certainty only via ________.",
+                options: ["ገዢና ሻጭ", "ግመል", "ንግድ", "ባህል", "አየር ንብረት", "ሦስት", "ሁለት", "ምርመራ", "ድንበር ተሻጋሪ", "ኢንዱስትሪ"],
+                correct: "ምርመራ",
+                explanationAm: "የኤች.አይ.ቪ ቫይረስን በሰዎች ገጽታ መገመት ስህተት ስለሆነ ብቸኛው ትክክለኛ ማረጋገጫ የላቦራቶሪ ምርመራ ነው።",
+                explanationEn: "Scientific diagnostic testing of blood is the exclusive secure way to detect HIV presence."
+            },
+
+            // --- PART 4: MULTIPLE CHOICE (30 Questions, indexed 30 - 59) ---
+            {
+                part: 4,
+                partTitle: "ክፍል 4፡ ምርጫ (Multiple Choice Questions)",
+                type: "multiple_choice",
+                text: "የአንድ ማኅበረሰብ ቋንቋ፣ አመጋገብ፣ አለባበስና ሠርግ ምን ተብለው ይጠራሉ?",
+                textEn: "What are the language, food, clothing, and wedding of a society called?",
+                options: [
+                    "ሀ. የባህል መገለጫዎች (Cultural expressions)",
+                    "ለ. ዘமናዊ ቴክኖሎጂ (Modern Technology)",
+                    "ሐ. የትራፊክ ደንቦች (Traffic Rules)"
+                ],
+                correct: "ሀ. የባህል መገለጫዎች (Cultural expressions)",
+                explanationAm: "የአንድ ማኅበረሰብ ቋንቋ፣ አመጋገብ፣ አለባበስና የጋብቻ ስነ-ስርዓቶች ባህልን የሚገልጹ መሠረታዊ ምሰሶዎች ናቸው።",
+                explanationEn: "Language, dietary habits, and social rites comprise central pillars of cultural expressions."
+            },
+            {
+                part: 4,
+                partTitle: "ክፍል 4፡ ምርጫ (Multiple Choice)",
+                type: "multiple_choice",
+                text: "የተለያየ ባህል ያላቸው ሰዎች እርስ በርስ ተከባብረውና ተቻችለው ሲኖሩ ምን ይባላል?",
+                textEn: "What is it called when people of diverse cultures live together in respect and tolerance?",
+                options: [
+                    "ሀ. የባህል መጥፋት (Cultural erosion)",
+                    "ለ. የባህል ብዝኀነት (Cultural Diversity)",
+                    "ሐ. የባህል አንድነት (Cultural Uniformity)"
+                ],
+                correct: "ለ. የባህል ብዝኀነት (Cultural Diversity)",
+                explanationAm: "ልዩነቶችን በማክበርና እኩልነትን በመቀበል ተከባብሮ መኖር የባህል ብዝኀነት ውበት መገለጫ ነው።",
+                explanationEn: "Coexisting harmoniously across different heritages defines cultural diversity."
+            },
+            {
+                part: 4,
+                partTitle: "ክፍል 4፡ ምርጫ (Multiple Choice)",
+                type: "multiple_choice",
+                text: "በአንድ ማኅበረሰብ የዕለት ተዕለት ሕይወት ውስጥ የሚታዩ ድርጊቶች ወይም ክዋኔዎች ምን ይባላሉ?",
+                textEn: "What are the daily practices and activities performed within a community called?",
+                options: [
+                    "ሀ. የባህል ክዋኔ (Cultural practices)",
+                    "ለ. የንግድ ድርድር (Trade negotiation)",
+                    "ሐ. የመንገድ ምልክት (Road signs)"
+                ],
+                correct: "ሀ. የባህል ክዋኔ (Cultural practices)",
+                explanationAm: "ማኅበረሰቦች በዕለት ተዕለት ኑሯቸው የሚያከናውኗቸው ማኅበራዊ ድርጊቶች ባህላዊ ክዋኔዎች በመባል ይታወቃሉ።",
+                explanationEn: "Daily social and cultural activities are categorized as cultural practices."
+            },
+            {
+                part: 4,
+                partTitle: "ክፍል 4፡ ምርጫ (Multiple Choice)",
+                type: "multiple_choice",
+                text: "ከሚከተሉት ውስጥ አንዱ የባህል ክዋኔ ምሳሌ ነው፡",
+                textEn: "Which of the following is an example of a cultural practice?",
+                options: [
+                    "ሀ. ባህላዊ የግጭት አፈታት (Traditional conflict resolution)",
+                    "ለ. አስፋልት መንገድ (Asphalt roads)",
+                    "ሐ. አውሮፕላን መንዳት (Flying an airplane)"
+                ],
+                correct: "ሀ. ባህላዊ የግጭት አፈታት (Traditional conflict resolution)",
+                explanationAm: "ባህላዊ የግጭት አፈታት በሀገር ሽማግሌዎች ታግዞ ሰላምን የማስፈን ዋና ባህላዊ ክዋኔ ነው።",
+                explanationEn: "Using elders to settle disputes amicably is a classic traditional cultural practice."
+            },
+            {
+                part: 4,
+                partTitle: "ክፍል 4፡ ምርጫ (Multiple Choice)",
+                type: "multiple_choice",
+                text: "ሞቃታማ የአየር ንብረት ባላቸው አካባቢዎች (እንደ አቃቂ ቃሊቲ) ሰዎች ምን ዓይነት ልብስ ያዘወትራሉ?",
+                textEn: "What kind of clothing do people in hot climate zones (such as Akaki Kality) usually wear?",
+                options: [
+                    "ሀ. ወፍራም ልብስ (Thick clothes)",
+                    "ለ. ስስ ልብሶች (Thin/lightweight clothes)",
+                    "ሐ. የክረምት ኮት (Winter coats)"
+                ],
+                correct: "ለ. ስስ ልብሶች (Thin/lightweight clothes)",
+                explanationAm: "ሞቃታማ አካባቢዎች ከፍተኛ ሙቀት ስላለ ስስና ቀለል ያሉ አልባሳትን መልበስ ይመረጣል።",
+                explanationEn: "Thin and airy clothes are the standard for high-temperature geographic locations."
+            },
+            {
+                part: 4,
+                partTitle: "ክፍል 4፡ ምርጫ (Multiple Choice)",
+                type: "multiple_choice",
+                text: "የተፈጥሮ ሀብትን (ውሃ፣ አፈር፣ ዕፅዋት) ለመጠበቅና ለመንከባከብ የሚረዳው የቱ ነው?",
+                textEn: "Which of the following helps to protect and conserve natural resources (water, soil, plants)?",
+                options: [
+                    "ሀ. ደን መጨፍጨፍ (Deforestation)",
+                    "ለ. እርከን መሥራት (Constructing terraces)",
+                    "ሐ. ቆሻሻን ወንዝ ውስጥ መጣል (Dumping trash in rivers)"
+                ],
+                correct: "ለ. እርከን መሥራት (Constructing terraces)",
+                explanationAm: "እርከን መሥራትና ደን መትከል ለአፈር መራቆትና ለውሃ መሟጠጥ ትልቅ መፍትሔዎች ናቸው።",
+                explanationEn: "Terrace structures effectively lock soil nutrients on hills, reducing runoff erosion."
+            },
+            {
+                part: 4,
+                partTitle: "ክፍል 4፡ ምርጫ (Multiple Choice)",
+                type: "multiple_choice",
+                text: "ከሚከተሉት ውስጥ ዋና ዋና ከሚባሉ የምጣኔ ሀብት እንቅስቃሴዎች ውስጥ የማይመደበው የቱ ነው?",
+                textEn: "Which of the following is NOT classified as a primary economic activity?",
+                options: [
+                    "ሀ. ንግድ (Trade)",
+                    "ለ. ግብርና (Agriculture)",
+                    "ሐ. ስርቆትና ልመና (Theft and begging)"
+                ],
+                correct: "ሐ. ስርቆትና ልመና (Theft and begging)",
+                explanationAm: "ስርቆትና ልመና ሕገ-ወጥና አምራች ያልሆኑ ድርጊቶች እንጂ ዋና ዋና የምጣኔ ሀብት እንቅስቃሴዎች አይደሉም።",
+                explanationEn: "Begging and stealing are counterproductive social ills, not productive economic activities."
+            },
+            {
+                part: 4,
+                partTitle: "ክፍል 4፡ ምርጫ (Multiple Choice)",
+                type: "multiple_choice",
+                text: "በሰዎች መካከል ዕቃን ወይም አገልግሎትን የመሸጥና የመግዛት እንቅስቃሴ ምን ይባላል?",
+                textEn: "What is the transactional activity of buying and selling goods or services called?",
+                options: [
+                    "ሀ. ንግድ (Trade)",
+                    "ለ. ትራፊክ (Traffic)",
+                    "ሐ. ባህል (Culture)"
+                ],
+                correct: "ሀ. ንግድ (Trade)",
+                explanationAm: "ዕቃዎችንና አገልግሎቶችን በገበያ ላይ የመለዋወጥ ሂደት ንግድ ይባላል።",
+                explanationEn: "Trade represents the physical buying and selling operations in a market."
+            },
+            {
+                part: 4,
+                partTitle: "ክፍል 4፡ ምርጫ (Multiple Choice)",
+                type: "multiple_choice",
+                text: "የባህል ልብሶች፣ የሸክላ ሥራዎችና የቆዳ ሥራዎች የትኛው የሥራ ውጤቶች ናቸው?",
+                textEn: "Traditional clothing, pottery, and leatherwork are products of which economic sector?",
+                options: [
+                    "ሀ. የኢንዱስትሪ ውጤት (Industrial products)",
+                    "ለ. የእደ-ጥበብ ውጤት (Handicraft products)",
+                    "ሐ. የትራንስፖርት ውጤት (Transportation products)"
+                ],
+                correct: "ለ. የእደ-ጥበብ ውጤት (Handicraft products)",
+                explanationAm: "የሸክላ፣ የሽመናና የቆዳ አልባሳት ስራዎች በእጅ በጥበብ የሚመረቱ የእደ-ጥበብ ውጤቶች ናቸው።",
+                explanationEn: "Handmade clothes, pots, and tanned skins are classified as handicraft outputs."
+            },
+            {
+                part: 4,
+                partTitle: "ክፍል 4፡ ምርጫ (Multiple Choice)",
+                type: "multiple_choice",
+                text: "ቆሻሻንና የፋብሪካ ተረፈ ምርትን በአግባቡ አለማስወገድ በአካባቢ ላይ ምን ያመጣል?",
+                textEn: "What happens to the environment if waste and factory by-products are not disposed of properly?",
+                options: [
+                    "ሀ. የተፈጥሮ ሀብት እንክብካቤ (Natural resource care)",
+                    "ለ. የአካባቢ መበከል (Environmental pollution)",
+                    "ሐ. የባህል ዕድገት (Cultural development)"
+                ],
+                correct: "ለ. የአካባቢ መበከል (Environmental pollution)",
+                explanationAm: "የፋብሪካና የቤት ቆሻሻዎችን በአደባባይና በወንዝ ውስጥ መጣል ለአደገኛ የአፈር፣ አየርና ውሃ መበከል ይዳርጋል።",
+                explanationEn: "Uncontrolled industrial discharge causes hazardous land and water pollution."
+            },
+            {
+                part: 4,
+                partTitle: "ክፍል 4፡ ምርጫ (Multiple Choice)",
+                type: "multiple_choice",
+                text: "በበይነመረብ (ኢንተርኔት/ድህረ-ገፅ) አማካኝነት የሚከናወን ዘመናዊ የግብይት ዓይነት ምንድነው?",
+                textEn: "What is the modern transaction method conducted online over the internet called?",
+                options: [
+                    "ሀ. ልማዳዊ ግብይት (Traditional trading)",
+                    "ለ. ዘመናዊ/ኦንላይን ግብይት (Online trade/E-commerce)",
+                    "ሐ. ኋላቀር ግብይት (Backward trading)"
+                ],
+                correct: "ለ. ዘመናዊ/ኦንላይን ግብይት (Online trade/E-commerce)",
+                explanationAm: "ዘመናዊ የኦንላይን ግብይት ኮምፒውተር ወይም ስልክ በመጠቀም በኢንተርኔት አማካኝነት ይከናወናል።",
+                explanationEn: "E-commerce or online trade facilitates buying/selling over remote internet pathways."
+            },
+            {
+                part: 4,
+                partTitle: "ክፍል 4፡ ምርጫ (Multiple Choice)",
+                type: "multiple_choice",
+                text: "ሰዎችና ዕቃዎች ከአንድ ቦታ ወደ ሌላ ቦታ የሚንቀሳቀሱበት ዘዴ ምን ይባላል?",
+                textEn: "What is the system by which people and goods relocate from one place to another called?",
+                options: [
+                    "ሀ. መጓጓዣ (Transportation)",
+                    "ለ. ግብይት (Trading)",
+                    "ሐ. ኢንዱስትሪ (Industry)"
+                ],
+                correct: "ሀ. መጓጓዣ (Transportation)",
+                explanationAm: "ሰዎችና ሸቀጦችን ከአካባቢ ወደ አካባቢ ለማዘዋወር የምንጠቀምበት መሣሪያ መጓጓዣ ይባላል።",
+                explanationEn: "Transportation is the physical system allowing moving objects/individuals between zones."
+            },
+            {
+                part: 4,
+                partTitle: "ክፍል 4፡ ምርጫ (Multiple Choice)",
+                type: "multiple_choice",
+                text: "ከሚከተሉት ውስጥ ዘመናዊ የመጓጓዣ ዘዴ የሆነው የቱ ነው?",
+                textEn: "Which of the following is considered a modern mode of transportation?",
+                options: [
+                    "ሀ. ግመል (Camel)",
+                    "ለ. ባቡርና አውሮፕላን (Train and Airplane)",
+                    "ሐ. በቅሎ (Mule)"
+                ],
+                correct: "ለ. ባቡርና አውሮፕላን (Train and Airplane)",
+                explanationAm: "ባቡርና አውሮፕላኖች ከፍተኛ ቁጥር ያላቸውን ሰዎች በፍጥነት ለማጓጓዝ የሚያገለግሉ ዘመናዊ የቴክኖሎጂ ውጤቶች ናቸው።",
+                explanationEn: "Trains and aviation represent motorized and fast modern transport technology."
+            },
+            {
+                part: 4,
+                partTitle: "ክፍል 4፡ ምርጫ (Multiple Choice)",
+                type: "multiple_choice",
+                text: "እግረኞች ከአደጋ ነፃ ሆነው መንገድን እንዲያቋርጡ የተዘጋጀው ባለነጭና ጥቁር መስመር ምን ይባላል?",
+                textEn: "What are the black and white stripes designated on roads for pedestrians to cross safely called?",
+                options: [
+                    "ሀ. አስፋልት (Asphalt)",
+                    "ለ. ዜብራ (የእግረኛ ማቋረጫ) (Zebra Crossing)",
+                    "ሐ. አጥር (Fence)"
+                ],
+                correct: "ለ. ዜብራ (የእግረኛ ማቋረጫ) (Zebra Crossing)",
+                explanationAm: "ዜብራ የተሽከርካሪዎችን ፍጥነት በመገደብ እግረኞች በደህንነት መንገድ እንዲያቋርጡ ታስቦ የተነደፈ ነው።",
+                explanationEn: "Zebra markings give pedestrians priority to walk safely across standard roads."
+            },
+            {
+                part: 4,
+                partTitle: "ክፍል 4፡ ምርጫ (Multiple Choice)",
+                type: "multiple_choice",
+                text: "የትራፊክ መብራት ቢጫ ቀለም ሲበራ ምንን ያመለክታል?",
+                textEn: "What does the yellow light on a traffic signal indicate?",
+                options: [
+                    "ሀ. መሄድን (Go)",
+                    "ለ. ማስጠንቀቂያ/መዘጋጀትን (Warning/Get ready)",
+                    "ሐ. መቆምን (Stop)"
+                ],
+                correct: "ለ. ማስጠንቀቂያ/መዘጋጀትን (Warning/Get ready)",
+                explanationAm: "የቢጫ ቀለም መብራት አሽከርካሪዎች ፍጥነታቸውን እንዲቀንሱና ለመቆም እንዲዘጋጁ ማስጠንቀቂያ ይሰጣል።",
+                explanationEn: "Yellow lights serve as warning indicators to slow down and prepare to stop."
+            },
+            {
+                part: 4,
+                partTitle: "ክፍል 4፡ ምርጫ (Multiple Choice)",
+                type: "multiple_choice",
+                text: "ለእግረኞች የተዘጋጀው የማስተላለፊያ መብራት አረንጓዴ ሲሆን ምን ማለት ነው?",
+                textEn: "What does it mean when the pedestrian light turns green?",
+                options: [
+                    "ሀ. መንገድ ማቋረጥ ይፈቀዳል (Allowed to cross)",
+                    "ለ. መቆም አለባቸው (Must stop)",
+                    "ሐ. መሮጥ አለባቸው (Must run)"
+                ],
+                correct: "ሀ. መንገድ ማቋረጥ ይፈቀዳል (Allowed to cross)",
+                explanationAm: "ለእግረኞች የሚበራው አረንጓዴ ምልክት መንገዱ ለእነሱ ክፍት መሆኑንና በጥንቃቄ መሻገር እንደሚችሉ ያመለክታል።",
+                explanationEn: "A green pedestrian sign indicates it is safe and allowed to cross the street."
+            },
+            {
+                part: 4,
+                partTitle: "ክፍል 4፡ ምርጫ (Multiple Choice)",
+                type: "multiple_choice",
+                text: "እግረኞች ሁልጊዜ የመንገዱን የትኛውን አቅጣጫ ወይም መስመር ይዘው መጓዝ አለባቸው?",
+                textEn: "Which side of the road should pedestrians walk on when there is no sidewalk?",
+                options: [
+                    "ሀ. የቀኝ መስመር (Right side)",
+                    "ለ. የግራ መስመር (Left side)",
+                    "ሐ. የመንገዱን መሃል (Middle of the road)"
+                ],
+                correct: "ለ. የግራ መስመር (Left side)",
+                explanationAm: "እግረኞች ሁልጊዜ ከመጪው መኪና ጋር ፊት ለፊት ለመተያየት እንዲችሉ የግራውን መስመር ይዘው መጓዝ አለባቸው።",
+                explanationEn: "Walking on the left allows pedestrians to face oncoming traffic directly for better visibility."
+            },
+            {
+                part: 4,
+                partTitle: "ክፍል 4፡ ምርጫ (Multiple Choice)",
+                type: "multiple_choice",
+                text: "የቆመ ተሽከርካሪን ተከልሎ መንገድ ማቋረጥ ምን ሊያስከትል ይችላል?",
+                textEn: "What can crossing the road by hiding behind a parked vehicle cause?",
+                options: [
+                    "ሀ. ደህንነት (Safety)",
+                    "ለ. የትራፊክ አደጋ (Traffic Accident)",
+                    "ሐ. ሽልማት (Reward)"
+                ],
+                correct: "ለ. የትራፊክ አደጋ (Traffic Accident)",
+                explanationAm: "የቆመ መኪና በስተጀርባ የሚመጡ ሌሎች ፈጣን ተሽከርካሪዎችን ለመመልከት ስለሚከለክል ለትልቅ አደጋ ያጋልጣል።",
+                explanationEn: "Hidden angles prevent oncoming drivers from seeing you, causing severe accidents."
+            },
+            {
+                part: 4,
+                partTitle: "ክፍል 4፡ ምርጫ (Multiple Choice)",
+                type: "multiple_choice",
+                text: "የመንገድ ዳር ምልክቶች በስንት ዋና ዋና ክፍሎች ይከፈላሉ?",
+                textEn: "Roadside traffic signs are divided into how many main categories?",
+                options: [
+                    "ሀ. በሁለት (2) (Two parts)",
+                    "ለ. በሦስት (3) (Three parts)",
+                    "ሐ. በአራት (4) (Four parts)"
+                ],
+                correct: "ለ. በሦስት (3) (Three parts)",
+                explanationAm: "የመንገድ ዳር የትራፊክ ምልክቶች በሦስት ይከፈላሉ፡ 1. የሚከለክሉ፣ 2. የሚያስገድዱ፣ እና 3. መረጃ ሰጪዎች ናቸው።",
+                explanationEn: "Traffic signs are systematically grouped into Regulatory, Warning/Mandatory, and Informational classes (3 parts)."
+            },
+            {
+                part: 4,
+                partTitle: "ክፍል 4፡ ምርጫ (Multiple Choice)",
+                type: "multiple_choice",
+                text: "'ለእግረኛ ማለፍ የተከለከለ ነው' የሚለው ምልክት ከየትኛው ይመደባል?",
+                textEn: "Under which category does the 'No Pedestrians Allowed' sign fall?",
+                options: [
+                    "ሀ. ከሚከለክሉ ምልክቶች (Regulatory/Prohibitory signs)",
+                    "ለ. ከመረጃ ሰጪዎች (Informational signs)",
+                    "ሐ. ከሚያስገድዱ (Mandatory signs)"
+                ],
+                correct: "ሀ. ከሚከለክሉ ምልክቶች (Regulatory/Prohibitory signs)",
+                explanationAm: "የተወሰኑ ድርጊቶችን የሚከለክሉ ምልክቶች (እንደ እግረኛ ማለፍ ክልከላ) 'ከሚከለክሉ ምልክቶች' ስር ይመደባሉ።",
+                explanationEn: "Prohibitive signs ban certain behaviors to prevent immediate hazards."
+            },
+            {
+                part: 4,
+                partTitle: "ክፍል 4፡ ምርጫ (Multiple Choice)",
+                type: "multiple_choice",
+                text: "ስለ ሆስፒታል፣ ሆቴል ወይም መኪና ማቆሚያ ቦታ መረጃ የሚሰጡ ምልክቶች ምን ይባላሉ?",
+                textEn: "What are the signs that provide information about hospitals, hotels, or parking areas called?",
+                options: [
+                    "ሀ. አስገዳጅ ምልክቶች (Mandatory signs)",
+                    "ለ. መረጃ ሰጪ ምልክቶች (Informational signs)",
+                    "ሐ. የሚከለክሉ (Prohibitory signs)"
+                ],
+                correct: "ለ. መረጃ ሰጪ ምልክቶች (Informational signs)",
+                explanationAm: "ስለ አካባቢያዊ አገልግሎቶች (እንደ ሆስፒታል ወይም ማቆሚያ) ጠቃሚ መግለጫ የሚሰጡ ምልክቶች 'መረጃ ሰጪ' ይባላሉ።",
+                explanationEn: "Informational signs guide road users toward vital public facilities nearby."
+            },
+            {
+                part: 4,
+                partTitle: "ክፍል 4፡ ምርጫ (Multiple Choice)",
+                type: "multiple_choice",
+                text: "በትራፊክ አደጋ ምክንያት በሰዎች ላይ ምን ዓይነት ጉዳት ሊደርስ ይችላል?",
+                textEn: "What kind of harm can people suffer due to road traffic accidents?",
+                options: [
+                    "ሀ. የአካል ጉዳትና ሞት (Physical injury and death)",
+                    "ለ. ሀብታም መሆን (Becoming rich)",
+                    "ሐ. ጤንነት መጨመር (Improved health)"
+                ],
+                correct: "ሀ. የአካል ጉዳትና ሞት (Physical injury and death)",
+                explanationAm: "የትራፊክ አደጋ በሰዎች ላይ ከባድ የአካል ጉዳት፣ የንብረት ውድመት አልፎ ተርፎም ሞትን ያስከትላል።",
+                explanationEn: "Automobile crashes frequently result in severe injuries or tragic fatalities."
+            },
+            {
+                part: 4,
+                partTitle: "ክፍል 4፡ ምርጫ (Multiple Choice)",
+                type: "multiple_choice",
+                text: "በመኪና መንገድ ላይ ኳስ መጫወት ወይም መሮጥ ምን ያመጣል?",
+                textEn: "What happens if children run or play football on motorways?",
+                options: [
+                    "ሀ. ለትራፊክ አደጋ ያጋልጣል (Exposes to traffic accidents)",
+                    "ለ. ጉልበት ይሰጣል (Builds energy)",
+                    "ሐ. ጨዋታን ያለምዳል (Builds sports habits)"
+                ],
+                correct: "ሀ. ለትራፊክ አደጋ ያጋልጣል (Exposes to traffic accidents)",
+                explanationAm: "የመኪና መንገድ ለተሽከርካሪዎች ብቻ የተዘጋጀ ስለሆነ በዚያ ላይ መሮጥና መጫወት ፈጣን አደጋን ይጋብዛል።",
+                explanationEn: "Active play on motorways presents extreme risks of collision with fast vehicles."
+            },
+            {
+                part: 4,
+                partTitle: "ክፍል 4፡ ምርጫ (Multiple Choice)",
+                type: "multiple_choice",
+                text: "የሰዎችን በሽታ የመከላከል አቅም የሚያዳክመው ቫይረስ ምንድን ነው?",
+                textEn: "What is the virus that weakens human immunity and protection systems?",
+                options: [
+                    "ሀ. ጉንፋን ቫይረስ (Flu Virus)",
+                    "ለ. ኤች.አይ.ቪ (HIV)",
+                    "ሐ. የኩፍኝ ቫይረስ (Measles Virus)"
+                ],
+                correct: "ለ. ኤች.አይ.ቪ (HIV)",
+                explanationAm: "የኤች.አይ.ቪ ቫይረስ በሰውነት ውስጥ ያሉትን ነጭ የደም ሴሎች በማጥቃት በሽታ የመከላከል አቅምን ያዳክማል።",
+                explanationEn: "HIV infects and degrades the immune defenses of the body over time."
+            },
+            {
+                part: 4,
+                partTitle: "ክፍል 4፡ ምርጫ (Multiple Choice)",
+                type: "multiple_choice",
+                text: "ኤድስ (AIDS) የሚለው በሽታ በምን ምክንያት ይከሰታል?",
+                textEn: "What causes the medical syndrome known as AIDS?",
+                options: [
+                    "ሀ. በኤች.አይ.ቪ ቫይረስ (By the HIV virus)",
+                    "ለ. ንጹህ ውሃ በመጠጣት (By drinking clean water)",
+                    "ሐ. ስፖርት በመሥራት (By exercising)"
+                ],
+                correct: "ሀ. በኤች.አይ.ቪ ቫይረስ (By the HIV virus)",
+                explanationAm: "ኤድስ የኤች.አይ.ቪ ቫይረስ በሰውነት ውስጥ ተባዝቶ የበሽታ መከላከል አቅምን ሙሉ በሙሉ ሲያጠፋ የሚከሰት የመጨረሻ ደረጃ በሽታ ነው።",
+                explanationEn: "Acquired Immunodeficiency Syndrome (AIDS) is caused directly by HIV progression."
+            },
+            {
+                part: 4,
+                partTitle: "ክፍል 4፡ ምርጫ (Multiple Choice)",
+                type: "multiple_choice",
+                text: "ከሚከተሉት ውስጥ አንዱ የኤች.አይ.ቪ/ኤድስ በሽታ ምልክት ሊሆን ይችላል፡",
+                textEn: "Which of the following can be a symptom of advanced HIV/AIDS?",
+                options: [
+                    "ሀ. ከፍተኛ ክብደት መቀነስና ሳል (Severe weight loss and coughing)",
+                    "ለ. ጥርስ ማደግ (Teeth growing)",
+                    "ሐ. ቁመት መጨመር (Height increasing)"
+                ],
+                correct: "ሀ. ከፍተኛ ክብደት መቀነስና ሳል (Severe weight loss and coughing)",
+                explanationAm: "አንድ ሰው በኤድስ ደረጃ ላይ ሲደርስ ተደጋጋሚ ሳል፣ ከፍተኛ ክብደት መቀነስና ድካም በምልክትነት ይታዩበታል።",
+                explanationEn: "Severe chronic weight loss and opportunistic respiratory infections like cough are symptoms of AIDS."
+            },
+            {
+                part: 4,
+                partTitle: "ክፍል 4፡ ምርጫ (Multiple Choice)",
+                type: "multiple_choice",
+                text: "ከኤች.አይ.ቪ ቫይረስ ጋር በተያያዘ በአሁኑ ጊዜ ትክክለኛው መረጃ የቱ ነው?",
+                textEn: "Which of the following is the correct scientific fact regarding HIV at present?",
+                options: [
+                    "ሀ. ፈዋሽ መድኃኒት አለው (Has a permanent cure)",
+                    "ለ. ፈዋሽ መድኃኒት የለውም (Has no permanent cure yet)",
+                    "ሐ. መድሃኒት አያስፈልገውም (Does not need any medication)"
+                ],
+                correct: "ለ. ፈዋሽ መድኃኒት የለውም (Has no permanent cure yet)",
+                explanationAm: "ለኤች.አይ.ቪ እስካሁን ድረስ ፈዋሽ መድኃኒት አልተገኘም፤ ነገር ግን እድሜን የሚያራዝሙ መከላከያ መድኃኒቶች አሉ።",
+                explanationEn: "There is currently no fully curative medicine for HIV, though control drugs exist."
+            },
+            {
+                part: 4,
+                partTitle: "ክፍል 4፡ ምርጫ (Multiple Choice)",
+                type: "multiple_choice",
+                text: "ኤች.አይ.ቪ ቫይረስ በሰውነታችን ውስጥ በፍጥነት እንዳይባዛ የሚረዱ መድሃኒቶች ምን ይባላሉ?",
+                textEn: "What are the drugs that help prevent HIV from multiplying rapidly in the body?",
+                options: [
+                    "ሀ. የፀረ-ኤች.አይ.ቪ መድሃኒቶች (Anti-Retroviral Therapy / ARV)",
+                    "ለ. የራስ ምታት መድሃኒት (Painkillers)",
+                    "ሐ. ባህላዊ ቅጠላቅጠል (Traditional herbs)"
+                ],
+                correct: "ሀ. የፀረ-ኤች.አይ.ቪ መድሃኒቶች (Anti-Retroviral Therapy / ARV)",
+                explanationAm: "የፀረ-ኤች.አይ.ቪ መድሃኒቶች (ARV) ቫይረሱ በሰውነት ውስጥ እንዳይባዛና የተማሪዎችንና የሰዎችን እድሜ እንዲራዘም ይረዳሉ።",
+                explanationEn: "Anti-Retroviral drugs suppress viral loads, keeping patients active and healthy."
+            },
+            {
+                part: 4,
+                partTitle: "ክፍል 4፡ ምርጫ (Multiple Choice)",
+                type: "multiple_choice",
+                text: "ከሚከተሉት ውስጥ ኤች.አይ.ቪ ቫይረስን ሊያስተላልፍ የሚችል ድርጊት የቱ ነው?",
+                textEn: "Which of the following actions can transmit the HIV virus?",
+                options: [
+                    "ሀ. በንፅህና በሌለው ስለታም ዕቃ (Using unsterilized sharp objects)",
+                    "ለ. አብሮ በመማርና በመጫወት (Learning and playing together)",
+                    "ሐ. ሰላምታ በመለዋወጥ (Shaking hands)"
+                ],
+                correct: "ሀ. በንፅህና በሌለው ስለታም ዕቃ (Using unsterilized sharp objects)",
+                explanationAm: "ኤች.አይ.ቪ በደም ንክኪ (ለምሳሌ ያልነጻ ስለታም ዕቃዎችን በጋራ መጠቀም) ይተላለፋል እንጂ አብሮ በመጫወትና እጅ በመጨባበጥ አይተላለፍም።",
+                explanationEn: "HIV can be transmitted via blood contact from unsterilized needles or razor blades."
+            },
+            {
+                part: 4,
+                partTitle: "ክፍል 4፡ ምርጫ (Multiple Choice)",
+                type: "multiple_choice",
+                text: "በኤች.አይ.ቪ የተያዙ ሰዎችን ወይም ሕፃናትን መርዳትና እንክብካቤ ማድረግ ምንድነው?",
+                textEn: "How should we view supporting and caring for people or children living with HIV?",
+                options: [
+                    "ሀ. ተገቢና የሚደገፍ ተግባር ነው (Proper and highly supported action)",
+                    "ለ. የተጠላ ተግባር ነው (Disliked/bad action)",
+                    "ሐ. አያስፈልግም (Not necessary)"
+                ],
+                correct: "ሀ. ተገቢና የሚደገፍ ተግባር ነው (Proper and highly supported action)",
+                explanationAm: "በቫይረሱ የተያዙ ወገኖችን በፍቅር መንከባከብ፣ መደገፍና አለማግለል የሁላችንም ግዴታና ተገቢ ሰብአዊ ተግባር ነው።",
+                explanationEn: "Showing compassion, care, and avoiding stigma is a vital human duty."
+            }
+        ];
+
+        let currentQuestionIndex = 0;
+        let userAnswers = {}; // Map of index to answer chosen
+        let studentName = "";
+        let studentId = "";
+
+        // UI Element selectors
+        const elWelcome = document.getElementById("step-welcome");
+        const elQuiz = document.getElementById("step-quiz");
+        const elResults = document.getElementById("step-results");
+
+        // Initialization / Validation before start
+        function startQuiz() {
+            studentName = document.getElementById("student-name").value.trim();
+            studentId = document.getElementById("student-id").value.trim();
+
+            if (!studentName || !studentId) {
+                alert("እባክዎን በመጀመሪያ የተማሪውን ስም እና መለያ ቁጥር ያስገቡ! / Please enter student name and ID!");
+                return;
+            }
+
+            // Populate identity overlays
+            document.getElementById("lbl-student-name").innerText = studentName;
+            document.getElementById("lbl-student-id").innerText = studentId;
+
+            // Switch Screen
+            elWelcome.classList.add("hidden");
+            elQuiz.classList.remove("hidden");
+            elQuiz.classList.add("flex");
+
+            // Setup first question
+            loadQuestion(0);
+        }
+
+        // Render Question at current index
+        function loadQuestion(index) {
+            currentQuestionIndex = index;
+            const qData = quizDatabase[index];
+
+            // Update Progress Header
+            document.getElementById("quiz-section-title").innerText = qData.partTitle;
+            document.getElementById("quiz-progress-txt").innerText = `ጥያቄ ${index + 1} ከ ${quizDatabase.length}`;
+            
+            const progressPercent = ((index + 1) / quizDatabase.length) * 100;
+            document.getElementById("quiz-progress-bar").style.width = `${progressPercent}%`;
+
+            // Render Question Text
+            document.getElementById("q-index-badge").innerText = index + 1;
+            document.getElementById("q-text").innerText = qData.text;
+            document.getElementById("q-text-en").innerText = qData.textEn;
+
+            // Render Answer Options
+            const optionsContainer = document.getElementById("answer-options-container");
+            optionsContainer.innerHTML = "";
+
+            // Hide previous instant feedback window initially
+            const feedbackEl = document.getElementById("instant-feedback");
+            feedbackEl.classList.add("hidden");
+
+            // Render specific layouts based on type
+            qData.options.forEach(opt => {
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.className = "w-full text-left p-4 rounded-2xl border-2 border-slate-200 hover:border-blue-400 bg-white hover:bg-blue-50/50 transition duration-150 flex items-center justify-between group";
+                
+                // Content inside button
+                btn.innerHTML = `
+                    <span class="font-medium text-slate-800 text-sm md:text-base">${opt}</span>
+                    <span class="w-6 h-6 rounded-full border border-slate-300 flex items-center justify-center group-hover:border-blue-500 text-xs">●</span>
+                `;
+
+                // Add selection action
+                btn.onclick = () => selectOption(opt, btn);
+
+                // If user already answered this, preserve state visually
+                if (userAnswers[index] !== undefined) {
+                    if (userAnswers[index] === opt) {
+                        btn.classList.add("border-indigo-500", "bg-indigo-50");
+                    }
+                }
+
+                optionsContainer.appendChild(btn);
+            });
+
+            // Adjust Skip/Next buttons visibility
+            document.getElementById("btn-back").disabled = (index === 0);
+            if (index === 0) {
+                document.getElementById("btn-back").classList.add("opacity-50", "cursor-not-allowed");
+            } else {
+                document.getElementById("btn-back").classList.remove("opacity-50", "cursor-not-allowed");
+            }
+
+            // Change Next text dynamically if it's the final submission
+            const nextBtn = document.getElementById("btn-next");
+            if (index === quizDatabase.length - 1) {
+                nextBtn.innerHTML = "📝 ፈተናውን ጨርስ (Finish & View Results)";
+                nextBtn.className = "px-6 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-bold transition duration-200 shadow-md";
+            } else {
+                nextBtn.innerHTML = "ቀጣይ ➡️";
+                nextBtn.className = "px-6 py-3 rounded-xl bg-teal-500 hover:bg-teal-600 text-white font-bold transition duration-200 shadow-md";
+            }
+
+            // If question has been answered, show instant feedback retroactively
+            if (userAnswers[index] !== undefined) {
+                showFeedback(userAnswers[index]);
+            }
+        }
+
+        // Logic when an option is selected
+        function selectOption(selectedOpt, buttonElement) {
+            const qData = quizDatabase[currentQuestionIndex];
+            
+            // Highlight chosen option
+            const buttons = document.getElementById("answer-options-container").getElementsByTagName("button");
+            for (let b of buttons) {
+                b.classList.remove("border-indigo-500", "bg-indigo-50", "border-emerald-500", "bg-emerald-50", "border-red-500", "bg-red-50");
+            }
+
+            // Save answer
+            userAnswers[currentQuestionIndex] = selectedOpt;
+
+            // Trigger visual feedback
+            showFeedback(selectedOpt);
+        }
+
+        // Display feedback for selected answer
+        function showFeedback(selectedOpt) {
+            const qData = quizDatabase[currentQuestionIndex];
+            const isCorrect = (selectedOpt === qData.correct);
+            const feedbackEl = document.getElementById("instant-feedback");
+            const feedbackIcon = document.getElementById("feedback-icon");
+            const feedbackTitle = document.getElementById("feedback-title");
+            const explanationAm = document.getElementById("explanation-am");
+            const explanationEn = document.getElementById("explanation-en");
+
+            feedbackEl.classList.remove("hidden");
+
+            // Style depending on correctness
+            if (isCorrect) {
+                feedbackEl.className = "p-4 rounded-2xl border-2 border-emerald-200 bg-emerald-50 text-emerald-800 transition duration-200";
+                feedbackIcon.innerText = "🎉";
+                feedbackTitle.innerText = "ትክክል ነህ/ነሽ! (Correct Answer!)";
+            } else {
+                feedbackEl.className = "p-4 rounded-2xl border-2 border-rose-200 bg-rose-50 text-rose-800 transition duration-200";
+                feedbackIcon.innerText = "❌";
+                feedbackTitle.innerText = `ስህተት ነው! ትክክለኛው መልስ፡ ${qData.correct}`;
+            }
+
+            explanationAm.innerText = qData.explanationAm;
+            explanationEn.innerText = qData.explanationEn;
+
+            // Style active buttons correctly
+            const buttons = document.getElementById("answer-options-container").getElementsByTagName("button");
+            for (let btn of buttons) {
+                const textSpan = btn.querySelector("span").innerText;
+                if (textSpan === qData.correct) {
+                    btn.classList.add("border-emerald-500", "bg-emerald-50");
+                } else if (textSpan === selectedOpt) {
+                    btn.classList.add("border-rose-500", "bg-rose-50");
+                }
+            }
+        }
+
+        // Handle navigation actions
+        function navigateQuestion(direction) {
+            const nextIndex = currentQuestionIndex + direction;
+
+            if (nextIndex < 0) return;
+
+            if (nextIndex >= quizDatabase.length) {
+                // Submit Quiz trigger
+                calculateAndShowResults();
+                return;
+            }
+
+            loadQuestion(nextIndex);
+        }
+
+        // Handle skipping current question
+        function skipQuestion() {
+            userAnswers[currentQuestionIndex] = "የተዘለለ (Skipped)";
+            navigateQuestion(1);
+        }
+
+        // Calculate and build final results dashboard
+        function calculateAndShowResults() {
+            let totalCorrect = 0;
+            let answeredCount = 0;
+
+            quizDatabase.forEach((q, idx) => {
+                const userAns = userAnswers[idx];
+                if (userAns !== undefined) {
+                    answeredCount++;
+                    if (userAns === q.correct) {
+                        totalCorrect++;
+                    }
+                }
+            });
+
+            // Switch Screen
+            elQuiz.classList.add("hidden");
+            elResults.classList.remove("hidden");
+
+            // Fill Identity
+            document.getElementById("res-student-name").innerText = studentName;
+            document.getElementById("res-student-id").innerText = studentId;
+            document.getElementById("res-score-badge").innerText = `${totalCorrect} / ${quizDatabase.length}`;
+
+            // Build grading evaluation feedback
+            const percent = (totalCorrect / quizDatabase.length) * 100;
+            const feedbackGradeEl = document.getElementById("score-grade-level");
+            
+            if (percent >= 85) {
+                feedbackGradeEl.className = "p-4 rounded-2xl border-2 border-emerald-400 bg-emerald-50 text-emerald-800 text-center";
+                feedbackGradeEl.innerHTML = `
+                    <h3 class="text-xl font-bold">🌟 በጣም በጣም ምርጥ! (Excellent Work!)</h3>
+                    <p class="text-sm mt-1">አንተ በጣም ጎበዝ ልጅ ነህ! ውጤትህ እጅግ ከፍተኛ ነው። በዚሁ ቀጥልበት።</p>
+                `;
+            } else if (percent >= 60) {
+                feedbackGradeEl.className = "p-4 rounded-2xl border-2 border-blue-400 bg-blue-50 text-blue-800 text-center";
+                feedbackGradeEl.innerHTML = `
+                    <h3 class="text-xl font-bold">👍 በጣም ጥሩ! (Good Job!)</h3>
+                    <p class="text-sm mt-1">ጥሩ ውጤት ነው! የተወሰኑትን ደግመህ ብታነብ ደግሞ ይበልጥ ጎበዝ ትሆናለህ።</p>
+                `;
+            } else {
+                feedbackGradeEl.className = "p-4 rounded-2xl border-2 border-yellow-400 bg-yellow-50 text-yellow-800 text-center";
+                feedbackGradeEl.innerHTML = `
+                    <h3 class="text-xl font-bold">📚 በርታ/በርቺ! (Needs Practice)</h3>
+                    <p class="text-sm mt-1">ክለሳ ማድረግ ያስፈልግሃል! ማብራሪያዎቹን በማየት እንደገና ሞክር።</p>
+                `;
+            }
+
+            // Build review table logs
+            const tbody = document.getElementById("audit-table-body");
+            tbody.innerHTML = "";
+
+            quizDatabase.forEach((q, idx) => {
+                const userAns = userAnswers[idx] || "ምላሽ አልተሰጠም";
+                const isCorrect = (userAns === q.correct);
+                const tr = document.createElement("tr");
+                tr.className = "border-b border-slate-100 hover:bg-slate-50";
+
+                tr.innerHTML = `
+                    <td class="p-2 font-bold">${idx + 1}</td>
+                    <td class="p-2 truncate max-w-xs">${q.text}</td>
+                    <td class="p-2 text-slate-700">${userAns}</td>
+                    <td class="p-2 text-emerald-600 font-semibold">${q.correct}</td>
+                    <td class="p-2 font-bold ${isCorrect ? 'text-emerald-500' : 'text-rose-500'}">
+                        ${isCorrect ? '✓ ትክክል' : '✗ ስህተት'}
+                    </td>
+                `;
+                tbody.appendChild(tr);
+            });
+        }
+
+        // Restart quiz
+        function restartQuiz() {
+            userAnswers = {};
+            currentQuestionIndex = 0;
+            
+            elResults.classList.add("hidden");
+            elWelcome.classList.remove("hidden");
+            
+            document.getElementById("student-name").value = "";
+            document.getElementById("student-id").value = "";
+        }
+
+        // Toggle detailed audit view
+        function toggleTeacherView() {
+            const auditLog = document.getElementById("teacher-audit-log");
+            auditLog.classList.toggle("hidden");
+        }
+
+        // Send Email to Teacher integration using system mailto
+        function sendEmailToTeacher() {
+            let correctCount = 0;
+            quizDatabase.forEach((q, idx) => {
+                if (userAnswers[idx] === q.correct) {
+                    correctCount++;
+                }
+            });
+
+            const subject = encodeURIComponent(`Grade 3 Assessment Score Report: ${studentName}`);
+            
+            // Build text report
+            let reportBody = `GRADE 3 ENVIRONMENTAL SCIENCE QUIZ RESULTS\n`;
+            reportBody += `==========================================\n`;
+            reportBody += `Student Name: ${studentName}\n`;
+            reportBody += `ID Number: ${studentId}\n`;
+            reportBody += `Final Score: ${correctCount} / 60\n`;
+            reportBody += `Passing Rate: ${((correctCount/60)*100).toFixed(1)}%\n\n`;
+            reportBody += `DETAILED RESPONSES:\n`;
+            
+            quizDatabase.forEach((q, idx) => {
+                const userAns = userAnswers[idx] || "Not answered/skipped";
+                const status = (userAns === q.correct) ? "CORRECT" : "INCORRECT";
+                reportBody += `${idx + 1}. ${q.text}\n   Answered: ${userAns} | Correct: ${q.correct} (${status})\n\n`;
+            });
+
+            const mailtoUrl = `mailto:mesayferedegn2@gmail.com?subject=${subject}&body=${encodeURIComponent(reportBody)}`;
+            window.location.href = mailtoUrl;
+        }
+    </script>
+</body>
+</html>
